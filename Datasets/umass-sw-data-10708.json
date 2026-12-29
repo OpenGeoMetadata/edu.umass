@@ -1,0 +1,63 @@
+{
+  "id": "umass-sw-data-10708",
+  "dct_title_s": "Index of Ecological Impact, Northeast U.S., 2010 and 2080",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: The index of ecological impact"
+  ],
+  "dct_description_sm": [
+    "Ecological impact indexes for the Designing Sustainable Landscapes project. The index of ecological impact (ecoImpact) is a measure of the relative change in ecological integrity over time under a specific landscape change scenario. Briefly, ecoImpact is derived from IEI, which is a composite index derived from several individual metrics measuring the intactness (i.e., freedom from anthropogenic disturbance or stress) and/or resiliency (i.e., ability to recover from anthropogenic disturbance or stress) of a site as applied to each unique ecosystem. EcoImpact measures the change in IEI between the current and future time steps relative to the current IEI. A site that experiences a major loss of IEI has a high predicted ecological impact. Includes five landscape change scenarios: 1) baseline 70-year (2010-2080) climate change and urban growth scenario without additional land protection",
+    "2) same as #1 but with 25% more demand for new development",
+    "3) same as #1 but with increased sprawl to the pattern of development",
+    "4) same as #1 but with both 25% more demand for new development and increased sprawl",
+    "and 5) same as #1 but with additional terrestrial reserve areas (core areas) protected from development as established for Nature's Network landscape design."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2010-2080"
+  ],
+  "dct_issued_s": "2017",
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "23118.96 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5T151W9"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10708\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/bf6e38bd-1441-414a-bd3d-39a108fa4e70/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/5c1ecebf-2dc6-4a16-930d-aaf3beecdd08/download\",\"label\":\"GeoTIFFs\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

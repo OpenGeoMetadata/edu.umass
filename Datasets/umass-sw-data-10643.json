@@ -1,0 +1,63 @@
+{
+  "id": "umass-sw-data-10643",
+  "dct_title_s": "Incident Solar Radiation (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Incident solar radiation settings variable"
+  ],
+  "dct_description_sm": [
+    "Ecological settings variable for the Designing Sustainable Landscapes project: incident solar radiation in the Northeast U.S., 30-m resolution raster data. The amount of sun affects temperature, moisture, and plant growth, affecting the communities found in each place."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Climate",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "1213.78 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5HQ3X50"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10643\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/9048f310-1a07-44b9-ab2b-2902706e6a69/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/f9aa4742-6852-4984-ba22-81241d7fbd32/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

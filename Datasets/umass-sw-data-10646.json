@@ -1,0 +1,73 @@
+{
+  "id": "umass-sw-data-10646",
+  "dct_title_s": "Route of the Leigh Fermors' Journey through Mani, Greece, 1951",
+  "dct_alternative_sm": [
+    "GIS data for mapping the Leigh Fermors\u2019 journey through the southern Mani Peninsula, Greece, in 1951"
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Mapping the Leigh Fermors\u2019 Journey through the Deep Mani in 1951' (https://doi.org/10.1017/S0068245423000023). GIS data created by mapping Patrick (Paddy) and Joan Leigh Fermor's journey through the Mani peninsula in 1951. The zip file contains 6 layers (in GeoJSON format) that can be used to display least-cost models of portions of their route, the hikes we carried out to recreate them, and our final interpretation of their route from start to finish."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Seifried, Rebecca M.",
+    "Gardner, Chelsea A.M."
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Line data",
+    "Point data"
+  ],
+  "dct_subject_sm": [
+    "travel writing",
+    "least-cost analysis",
+    "geographic information systems",
+    "geospatial",
+    "landscape archaeology",
+    "Archaeological Anthropology",
+    "Digital Humanities",
+    "Geographic Information Sciences",
+    "History"
+  ],
+  "dcat_theme_sm": [
+    "Location",
+    "Society",
+    "Transportation"
+  ],
+  "dct_temporal_sm": [
+    "1951"
+  ],
+  "dct_issued_s": "2021",
+  "gbl_indexYear_im": [
+    1951
+  ],
+  "dct_spatial_sm": [
+    "Mani Peninsula",
+    "Greece"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_license_sm": [
+    "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoJSON",
+  "gbl_fileSize_s": "2.67 MB",
+  "dct_identifier_sm": [
+    "10.7275/jjx2-en08"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(22.347277, 22.570598, 36.750572, 36.384725)",
+  "dcat_bbox": "ENVELOPE(22.347277, 22.570598, 36.750572, 36.384725)",
+  "dcat_centroid": "36.567649,22.458938",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10646\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/03bd46e1-298e-4bca-97aa-fd05dd28c379/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/2aad6739-16bc-481f-966a-2c2d84b16487/download\",\"label\":\"GeoJSONs\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

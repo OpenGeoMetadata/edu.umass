@@ -1,0 +1,75 @@
+{
+  "id": "umass-sw-data-21686",
+  "dct_title_s": "Fire Ignition by Anthropogenic Causes, Western U.S., 2000-2012",
+  "dct_alternative_sm": [
+    "Anthropogenic Ignitions"
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Quantifying the Human Influence on Fire Ignition Across the Western USA' (https://hdl.handle.net/20.500.14394/37641). This dataset contains ignition points derived from the Moderate Resolution Imaging Spectrometer (MODIS) Burned Area Product (2000\u20132012), stored as latitude longitude pairs in a CSV. It also contains a random subset of unburned points. Both ignition and unburned points have associated anthropogenic feature data, including presence of agriculture, population density, percent Wildland Urban Interface, distance to infrastructure, and whether or not the ignition was caused by humans."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Fusco, Emily J.",
+    "Abatzoglou, John T.",
+    "Balch, Jennifer K.",
+    "Finn, John T",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data"
+  ],
+  "dct_subject_sm": [
+    "Biology"
+  ],
+  "dcat_theme_sm": [
+    "Agriculture",
+    "Environment",
+    "Events"
+  ],
+  "dct_temporal_sm": [
+    "2000-2012"
+  ],
+  "dct_issued_s": "2016-01",
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+  ],
+  "dct_spatial_sm": [
+    "Western U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Tabular Data",
+  "gbl_fileSize_s": "18.04 MB",
+  "dct_identifier_sm": [
+    "10.7275/R56W9803"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-124.497664, -102.046002, 48.995058, 31.337831)",
+  "dcat_bbox": "ENVELOPE(-124.497664, -102.046002, 48.995058, 31.337831)",
+  "dcat_centroid": "40.166445,-113.271833",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/21686\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/e428c04c-5549-414f-855e-9ae21d4b545a/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/dcbfe6fc-d28d-4021-84c7-1ae8b97e5284/content\",\"label\":\"CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

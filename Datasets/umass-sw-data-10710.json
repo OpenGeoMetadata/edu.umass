@@ -1,0 +1,63 @@
+{
+  "id": "umass-sw-data-10710",
+  "dct_title_s": "DSLland Land Cover (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: DSLland and Subsysland"
+  ],
+  "dct_description_sm": [
+    "This package contains the 30m-resolution land cover map used as an organizational framework for the Designing Sustainable Landscapes project. DSLland is derived primarily from a modified version of The Nature Conservancy's (TNC) Northeast Habitat Classification map. For our purposes, we adopted the 'habitat' level of the hierarchy (which we refer to as \"ecosystems\") as our finest scale, as it is the most appropriate classification for our ecological assessment. The attribute table also includes the \u2018formation\u2019 level for users that prefer a coarse classification. The included key crosswalks classes between products: the ECOSYSTEM and EXPORT_VALUE columns correspond to DSLland in this data package, while the SYSTEM column corresponds to the subsystem land data provided separately."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Land Cover"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "222.61 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5P8494J"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10710\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/b38e2c53-4b0f-44d6-b938-cb089a0bffce/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/4fcbd9dd-c2e1-4af7-b699-3a2899defc1d/download\",\"label\":\"GeoTIFF and CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

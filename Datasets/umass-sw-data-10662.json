@@ -1,0 +1,69 @@
+{
+  "id": "umass-sw-data-10662",
+  "dct_title_s": "Abundance Suitable Habitat for Invasive Plant Species in the Contiguous U.S., 2022 and 2C Warming Scenario",
+  "dct_alternative_sm": [
+    "Raster Data for << Shifting hotspots: Climate change projected to drive contractions and expansions of invasive plant abundance ranges>>"
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Shifting hotspots: Climate change projected to drive contractions and expansions of invasive plant abundance ranges' (https://doi.org/10.1111/ddi.13787). Data shows current and future abundance suitable habitat for invasive plant species in the contiguous United States. Each GeoTIFF file represents the current or future range prediction maps of habitat suitable for supporting abundant populations (greater than or equal to 5% cover) of 1 of 144 invasive plant taxa. Future climatic conditions are modeled under a +2oC warming scenario. See associated publication for model fitting and ensemble details."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Evans, Annette",
+    "Beaury, Evelyn",
+    "Engelstad, Peder",
+    "Teich, Nathan",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "abundance habitat maps",
+    "climate change",
+    "species code",
+    "invasive plant biogeography",
+    "abundance habitat suitability",
+    "Natural Resources and Conservation"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Climate",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2022",
+    "2C warming scenario"
+  ],
+  "dct_issued_s": "2022",
+  "gbl_indexYear_im": [
+    2022
+  ],
+  "dct_spatial_sm": [
+    "United States"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "86.76 MB",
+  "dct_identifier_sm": [
+    "10.7275/f172-4c95"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_bbox": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_centroid": "37.234600,-95.825935",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10662\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/6522a7f1-e626-4981-ba4c-f4077ed82f91/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/1b6f4513-96cb-481a-9667-b8594d2f7135/download\",\"label\":\"GeoTIFFs\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

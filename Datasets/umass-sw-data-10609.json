@@ -1,0 +1,59 @@
+{
+  "id": "umass-sw-data-10609",
+  "dct_title_s": "Subsysland Land Cover (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Subsysland"
+  ],
+  "dct_description_sm": [
+    "This package contains the 30m-resolution subsystem land cover map used for the Designing Sustainable Landscapes project. It differs from DSLLand (the primary land cover map) in two ways: (1) it has finer thematic resolution, and (2) small streams are not burned in. This is the \u201cdry\u201d version of subsysland. A separate \u201cwet\u201d version (streams burned in) exists but is not distributed here. The included key crosswalks classes between products: the ECOSYSTEM and EXPORT_VALUE columns correspond to the DSLland data provided separately, while the SYSTEM column corresponds to the subsystem land data in this package."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Land Cover"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2019",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "368.41 MB",
+  "dct_identifier_sm": [
+    "10.7275/19ef-gd88"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10609\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/8f726214-3fac-447c-b22e-94c8650d7a6f/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/1c4eb5f3-7e95-429e-91ef-7b3604cf3994/download\",\"label\":\"GeoTIFF and CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "umass-sw-data-21689",
+  "dct_title_s": "Distribution and Ranked Abundance of Invasive Plant Species, Northeast U.S., 2016",
+  "dct_alternative_sm": [
+    "Northeast Invasive Plants Data"
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Frequency of invasive plant occurrence is not a suitable proxy for abundance in the Northeast United States' (https://hdl.handle.net/20.500.14394/37656). The data are distribution and ranked abundance data for thirteen invasive plants in the Northeast U.S. compiled from various spatial repositories for invasive species. iMAP invasives data are not included in this dataset because they are not publicly available. iMAP data can be requested from individual states."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Cross, Tyler",
+    "Finn, John T",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Natural Resources and Conservation"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2016"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2016
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Tabular Data",
+  "gbl_fileSize_s": "4.44 MB",
+  "dct_identifier_sm": [
+    "10.7275/R55T3HFJ"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.667, -68.05361, 47.25091, 36.58095)",
+  "dcat_bbox": "ENVELOPE(-83.667, -68.05361, 47.25091, 36.58095)",
+  "dcat_centroid": "41.915930,-75.860305",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/21689\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/091c821f-007b-4edc-98aa-246cc26d28e3/download\",\"label\":\"TXT\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/3e503464-31b6-4dc5-b447-fb29781a4023/download\",\"label\":\"CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

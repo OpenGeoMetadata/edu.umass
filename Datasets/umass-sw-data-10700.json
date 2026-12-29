@@ -1,0 +1,64 @@
+{
+  "id": "umass-sw-data-10700",
+  "dct_title_s": "Traffic Intensity (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Traffic metric"
+  ],
+  "dct_description_sm": [
+    "Metrics for the Designing Sustainable Landscapes project: traffic stressor metric in the Northeast U.S., 30-m resolution raster. The traffic metric assesses the effect of road (and railroad) traffic on animal populations due to road mortality. It integrates the distance to and traffic intensity of roads in the neighborhood of the focal cell. As a stressor metric, traffic values range from 0 (no effect from road traffic) to 1 (severe effect",
+    "although in real landscapes, the metric never reaches 1)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Transportation"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "348.64 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5V12313"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10700\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/53249d02-b9ff-4ffd-9fb2-f4073b9da783/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/72e6ed2b-e242-42bb-96a4-0e06fb8f0a90/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

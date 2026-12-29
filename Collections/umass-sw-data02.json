@@ -1,0 +1,50 @@
+{
+    "dct_title_s": "Designing Sustainable Landscapes Datasets",
+    "dct_description_sm": [
+      "Spatial datasets created for the Designing Sustainable Landscapes (DSL) Project, a landscape conservation project applied to date to 13 states in the Northeastern United States. The purpose is to provide guidance for strategic habitat conservation by assessing ecological integrity and landscape capability for a suite of representative species across the landscape. Assessments are done for both the current landscape and potential future landscapes, as modified by an urban growth model and models of climate change and sea level rise. The DSL project provides much of the basis of conservation planning tools for Nature's Network and Connect the Connecticut. Designing Sustainable Landscapes is a project of the Landscape Ecology Lab at theUniversity of Massachusetts (Kevin McGarigal, Bradley Compton, Ethan Plunkett, and William DeLuca, with significant contributions from Joanna Grand, Liz Willey, Scott Jackson, Andrew Milliken, and Scott Schwenk). It is supported primarily by the North Atlantic Landscape Conservation Cooperative (NALCC), with additional support from the Northeast Climate Adaptation Science Center (NECSC) and the University of Massachusetts, Amherst."
+    ],
+    "dct_language_sm": [
+        "eng"
+    ],
+    "schema_provider_s": "UMass",
+    "gbl_resourceClass_sm": [
+        "Collections",
+        "Datasets"
+    ],
+    "gbl_resourceType_sm": [
+        "Point data",
+        "Polygon data",
+        "Line data",
+        "Raster data",
+        "Table data"
+    ],
+    "dct_subject_sm": [
+    ],
+    "dct_temporal_sm": [
+        "2010-2080"
+    ],
+    "gbl_indexYear_im": [
+    ],
+    "dct_spatial_sm": [
+        "United States"
+    ],
+    "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+    "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+    "dcat_centroid": "42.2222,-75.4570",
+    "dct_rights_sm": [
+        "This collection is part of the ScholarWorks@UMassAmherst Data & Datasets Repository. Holdings are open access and freely available. End users may download and use posted materials in any manner not prohibited by copyright or other applicable law and subject to the ScholarWorks Terms of Use."
+    ],
+    "dct_rightsHolder_sm": [
+        "University of Massachusetts Amherst Libraries"
+    ],
+    "dct_accessRights_s": "Public",
+    "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/54528/\"}",
+    "id": "umass-sw-data02",
+    "dct_identifier_sm": [
+        "sw-data02"
+    ],
+    "gbl_mdModified_dt": "2026-09-15T15:00:00Z",
+    "gbl_mdVersion_s": "Aardvark",
+    "gbl_suppressed_b": false,
+    "gbl_georeferenced_b": false
+  }

@@ -1,0 +1,67 @@
+{
+  "id": "umass-sw-data-10660",
+  "dct_title_s": "Sea Level Rise Fingerprints and Time Series, Antarctica, 2100-2300 CE",
+  "dct_alternative_sm": [
+    "Model data for 'The Paris Agreement and climate justice: inequitable impacts of sea level rise associated with temperature targets'"
+  ],
+  "dct_description_sm": [
+    "Data repository for the manuscript 'The Paris Agreement and Climate Justice: Inequitable Impacts of Sea Level Rise Associated With Temperature Targets' (https://doi.org/10.1029/2022EF002940). The data contained here is related to the sea level rise fingerprints generated for the study. These include the projected sea level rise fingerprint data at years 2100, 2200, and 2300 under emissions scenarios RCP4.5 and RCP8.5. For RCP4.5 data are from ice sheet simulations which include marine ice sheet instability. For RCP8.5 data is presented for two scenarios- one which includes only marine ice sheet instability and one that includes both marine ice sheet instability as well as marine ice cliff instability."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Sadai, Shaina",
+    "Gomez, Natalya",
+    "DeConto, Robert"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "sea level rise",
+    "climate change",
+    "Antarctica",
+    "Climate",
+    "Oceanography"
+  ],
+  "dcat_theme_sm": [
+    "Climate",
+    "Geology"
+  ],
+  "dct_temporal_sm": [
+    "2100-2300"
+  ],
+  "dct_issued_s": "2022",
+  "gbl_indexYear_im": [
+    2100,
+    2200,
+    2300
+  ],
+  "dct_spatial_sm": [
+    "Antarctica"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "29.99 MB",
+  "dct_identifier_sm": [
+    "10.7275/bshp-wq34"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-179.0, 179.0, -63.0, -89.0)",
+  "dcat_bbox": "ENVELOPE(-179.0, 179.0, -63.0, -89.0)",
+  "dcat_centroid": "-76.000000,0.000000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10660\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/80eda61f-aa3c-42f0-82c2-db5da48e76a5/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/7d0abf32-7c9d-46b4-8fe7-80e60f7913e9/download\",\"label\":\"GeoTIFFs\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

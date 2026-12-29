@@ -1,0 +1,75 @@
+{
+  "id": "umass-sw-data-10610",
+  "dct_title_s": "Mean Aboveground Carbon in the Great Basin, U.S., 2011-2014",
+  "dct_alternative_sm": [
+    "Source data for \"Accounting for aboveground carbon storage in shrubland and woodland ecosystems in the Great Basin\""
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Accounting for aboveground carbon storage in shrubland and woodland ecosystems in the Great Basin' (https://doi.org/10.1002/ecs2.2821). Data pack contains an Esri file geodatabase with 15 raster files of mean aboveground carbon on different landcover types. Compiled using data from years 2011-2014."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Fusco, Emily J.",
+    "Rau, Benjamin M.",
+    "Falkowski, Michael",
+    "Filippelli, Steven",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "ArcGIS",
+    "GIS",
+    "data",
+    "Great Basin",
+    "shrubland",
+    "woodland",
+    "Environmental Studies"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Land Cover"
+  ],
+  "dct_temporal_sm": [
+    "2011-2014"
+  ],
+  "dct_issued_s": "2019",
+  "gbl_indexYear_im": [
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "dct_spatial_sm": [
+    "Great Basin, U.S.",
+    "Western U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_license_sm": [
+    "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Geodatabase",
+  "gbl_fileSize_s": "1685.21 MB",
+  "dct_identifier_sm": [
+    "10.7275/355q-5v83"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-122.3897, -111.2765, 49.0596, 36.8294)",
+  "dcat_bbox": "ENVELOPE(-122.3897, -111.2765, 49.0596, 36.8294)",
+  "dcat_centroid": "42.977571,-116.650000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10610\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/c029216e-9bfa-4ad1-9c19-e6c5d53faa6b/content\",\"label\":\"Geodatabase\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

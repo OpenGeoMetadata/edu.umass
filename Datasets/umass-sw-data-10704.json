@@ -1,0 +1,66 @@
+{
+  "id": "umass-sw-data-10704",
+  "dct_title_s": "Salt Marsh Ditches (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Salt Marsh Ditching Metric"
+  ],
+  "dct_description_sm": [
+    "Metrics for the Designing Sustainable Landscapes project: salt marsh ditching metric in the Northeast U.S., 30-m resolution raster. The metric is based on a custom image analysis process that identifies most ditches in salt marshes throughout the northeast from 1 m Lidar-based DEMs. The algorithm uses a kernel to identify local depressions that could be ditches. It then uses a morphological skeletonize algorithm to draw a 1 m-wide line through the middle of depressions, and then uses an original approach, \u201cclockfacing,\u201d to find linear features in these centerlines of depressions and connect disconnected sections. These potential ditches are converted from raster to linear features, and long, fairly straight sections are tagged as ditches. These linear ditches are converted back to a 1 m raster, then to a 30 m raster, with a value indicating ditch density in each cell. Finally, the ditching metric itself measures the intensity of ditches in the neighborhood of each salt marsh cell using a kernel estimator. As a stressor metric, salt marsh ditching provides an index of the relative intensity of ditching in salt marshes. Metric values range from 0 (no effect from nearby ditches) to 1 (severe effect)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data",
+    "Polygon data",
+    "Line data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters",
+    "Oceans"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "17.26 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5FQ9TTX"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10704\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/b1ba11a7-89a1-4419-beb5-93690b398520/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/3f0fef1b-22bf-4a9a-bef8-4c224b4dd4b0/download\",\"label\":\"GeoTIFFs and Shapefiles\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

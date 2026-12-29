@@ -1,0 +1,68 @@
+{
+  "id": "umass-sw-data-10663",
+  "dct_title_s": "Abundance Data for Invasive Plant Species in the Contiguous U.S., 2022",
+  "dct_alternative_sm": [
+    "CSV Data for << Shifting hotspots: Climate change projected to drive contractions and expansions of invasive plant abundance ranges>>"
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Shifting hotspots: Climate change projected to drive contractions and expansions of invasive plant abundance ranges' (https://doi.org/10.1111/ddi.13787). Abundance data for 175 invasive plant species across the lower 48 United States, taken from the USDA PLANTS Database. Each abundance record includes a unique ID, the dataset from which the datapoint was derived from, decimal longitude, decimal latitude, the species code, percentage cover, and cover type."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Evans, Annette",
+    "Beaury, Evelyn",
+    "Engelstad, Peder",
+    "Teich, Nathan",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "abundance habitat",
+    "percent cover",
+    "species code",
+    "invasive plant biogeography",
+    "Natural Resources and Conservation"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Climate",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2022"
+  ],
+  "dct_issued_s": "2022",
+  "gbl_indexYear_im": [
+    2022
+  ],
+  "dct_spatial_sm": [
+    "United States"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Tabular Data",
+  "gbl_fileSize_s": "27.80 MB",
+  "dct_identifier_sm": [
+    "10.7275/xrp1-rf69"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_bbox": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_centroid": "37.234600,-95.825935",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10663\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/bbb3f857-0724-4e69-a2dd-79bb24587e66/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/6ae45fa2-8d6f-4897-a9f2-4711fdd8bbac/content\",\"label\":\"Table Information\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/f454f068-a895-4c35-8aab-d8ae020cae50/content\",\"label\":\"CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}
