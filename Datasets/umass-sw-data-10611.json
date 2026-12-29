@@ -1,0 +1,83 @@
+{
+  "id": "umass-sw-data-10611",
+  "dct_title_s": "Invasive Grasses and Fire Occurrence in the Contiguous U.S., 2000-2015",
+  "dct_alternative_sm": [
+    "Source data for \"Invasive grasses increase fire occurrence and frequency across U.S. ecoregions.\""
+  ],
+  "dct_description_sm": [
+    "Data for the manuscript 'Invasive grasses increase fire occurrence and frequency across U.S. ecoregions' (https://doi.org/10.1073/pnas.1908253116). The data is in the format of a file geodatabase with vector point layers for 12 invasive grass species: Arundo donax, Bromus rubens, Bromus tecorum, Imperata cylindrica, Miscanthus sinensis, Microstegium vimineum, Neyraudia reynaudiana, Pennisetum ciliare, Phragmites australis, Schismus arabicus, Schismus barbatus, and Taeniatherum caput-medusae. Each observation point refers to a 500m pixel. The attribute table contains data on fire occurence within the period 2000-2015 and the presence or absence of invasive grass species."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Fusco, Emily J.",
+    "Finn, John T.",
+    "Balch, Jennifer K.",
+    "Nagy, R. Chelsea",
+    "Bradley, Bethany"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data"
+  ],
+  "dct_subject_sm": [
+    "data",
+    "gis",
+    "ArcGIS",
+    "invasive grasses",
+    "fire occurrence",
+    "U.S. ecoregions"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Environment",
+    "Events"
+  ],
+  "dct_temporal_sm": [
+    "2000-2015"
+  ],
+  "dct_issued_s": "2019",
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "dct_spatial_sm": [
+    "United States"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Geodatabase",
+  "gbl_fileSize_s": "1.40 MB",
+  "dct_identifier_sm": [
+    "10.7275/ndsz-eh64"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-120.4846, -72.5128, 49.0888, 24.6933)",
+  "dcat_bbox": "ENVELOPE(-120.4846, -72.5128, 49.0888, 24.6933)",
+  "dcat_centroid": "37.626258,96.244007",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10611\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/2c87d8e3-fc16-4c18-bab3-02281eb264d3/content\",\"label\":\"Geodatabase\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

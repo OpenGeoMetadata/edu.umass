@@ -1,0 +1,68 @@
+{
+    "dct_title_s": "Road Map of Springfield, MA, 1826",
+    "dct_alternative_sm": [
+      "Springfield [cartographic material]: surveyed by direction of the town 1826, 1827"
+    ],
+    "dct_description_sm": [
+        "Road map of the town of Springfield, MA, in 1826, showing roads, churches, factories, mills, schools, and the names of some property owners. Distances are measured along some of the roads. The map was scanned and manually georeferenced by staff at UMass Amherst Libraries. Coordinate system: NAD 1983 State Plane Massachusetts Mainland (EPSG 26986)."
+    ],
+    "dct_language_sm": [
+        "eng"
+    ],
+    "dct_creator_sm": [
+        "Bowles, Samuel, 1797-1851"
+    ],
+    "dct_publisher_sm": [
+        "Pelton, Oliver, 1798-1882"
+    ],
+    "schema_provider_s": "UMass",
+    "gbl_resourceClass_sm": [
+        "Maps"
+    ],
+    "gbl_resourceType_sm": [
+        "Road maps"
+    ],
+    "dct_subject_sm": [
+        "Historical maps"
+    ],
+    "dcat_theme_sm": [
+        "Boundaries",
+        "Property",
+        "Transportation"
+    ],
+    "dct_temporal_sm": [
+        "1826"
+    ],
+    "dct_issued_s": "1827",
+    "gbl_indexYear_im": [
+        1826
+    ],
+    "dct_spatial_sm": [
+        "Springfield, MA",
+        "Hampden County, MA"
+    ],
+    "locn_geometry": "POLYGON((-72.477194 42.2241139,-72.643899 42.2123355,-72.624734 42.0636352,-72.458416 42.0753863,-72.477194 42.2241139))",
+    "dcat_bbox": "ENVELOPE(-72.643899,-72.458416,42.2241139,42.0636352)",
+    "pcdm_memberOf_sm": [
+        "umass-scua-maps01"
+    ],
+    "dct_rights_sm": [
+        "Requests to publish, redistribute, or replicate this material should be addressed to the Robert S. Cox Special Collections and University Archives, University of Massachusetts Amherst Libraries. For more information, see <a href=\"http://scua.library.umass.edu/services-at-scua/permissions/\">http://scua.library.umass.edu/services-at-scua/permissions/</a>. "
+    ],
+    "dct_rightsHolder_sm": [
+        "Robert S. Cox Special Collections and University Archives, University of Massachusetts Amherst Libraries"
+    ],
+    "dct_accessRights_s": "Public",
+    "dct_format_s": "GeoTIFF",
+    "gbl_fileSize_s": "65.3 MB",
+    "dct_references_s": "{\"http://schema.org/url\":\"https://credo.library.umass.edu/view/full/mump000-g3764-s7-1826-b7-i001\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://credo.library.umass.edu/media/mump000-g3764-s7-1826-b7-i001.reference.tif\",\"label\":\"GeoTIFF\"},{\"url\":\"https://credo.library.umass.edu/images/resize/full/mump000-g3764-s7-1826-b7-i001_00001.jpg\",\"label\":\"High-Res JPG\"}],\"http://iiif.io/api/image\":\"https://credo.library.umass.edu/iiif/mump000-g3764-s7-1826-b7-i001_00001.tif/info.json\"}",
+    "id": "umass-mump000-g3764-s7-1826-b7-i001",
+    "dct_identifier_sm": [
+        "mump000-g3764-s7-1826-b7-i001"
+    ],
+    "gbl_mdModified_dt": "2026-12-09T13:00:00Z",
+    "gbl_mdVersion_s": "Aardvark",
+    "gbl_suppressed_b": false,
+    "gbl_georeferenced_b": true,
+    "umass_geonameID_s": "4935512"
+  }

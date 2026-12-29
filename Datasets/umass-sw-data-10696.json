@@ -1,0 +1,65 @@
+{
+  "id": "umass-sw-data-10696",
+  "dct_title_s": "Topographic Wetness and Flow Volume (30m), Northeast U.S., 2010 and 2080",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Topographic wetness and Flow volume settings variables"
+  ],
+  "dct_description_sm": [
+    "Ecological settings variable for the Designing Sustainable Landscapes project: topographic wetness and flow volume in the Northeast U.S., 30-m resolution raster data. These variables are two ways of assessing the flow of water",
+    "they share an underlying algorithm. Topographic wetness gives an estimate of the amount of moisture at any point in the landscape based on topography, which has a major effect on species habitat, soils, and the nutrient cycle. It ranges, in arbitrary units, from low values at hilltops and steep upper slopes to high values in low, flat areas with high flow accumulation. All lotic and lentic water bodies share the same maximum value. Flow volume ranges in arbitrary units from 0 in uplands to a maximum in large rivers. It estimates the amount of water flowing into and through aquatic and wetland systems, which, along with gradient, largely determines species habitat and sediment transport. Flow volume is often coarsely estimated by stream order."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters"
+  ],
+  "dct_temporal_sm": [
+    "2010-2080"
+  ],
+  "dct_issued_s": "2018",
+  "gbl_indexYear_im": [
+    2010,
+    2080
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "1226.63 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5BZ648T"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10696\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/abd47cf4-a813-4e9b-962e-7706a2887a2a/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/471a999f-fa03-43cc-b582-c3902c3bcc1c/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

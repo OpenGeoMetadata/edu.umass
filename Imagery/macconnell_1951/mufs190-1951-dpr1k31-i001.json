@@ -1,0 +1,74 @@
+{
+    "dct_title_s": "Aerial Photo of County subdivisions not defined, MA (dpr-1k-31), 1951",
+    "dct_description_sm": [
+        "Georeferenced black-and-white aerial photograph taken on October 18, 1951, of County subdivisions not defined (Nantucket County, MA), at an approximate scale of 1:20,000. The photo was analyzed as part of a statewide land-use study directed by William P. MacConnell, professor in the Department of Forestry and Wildlife Management at UMass Amherst. The inked photo was scanned and manually georeferenced in ArcGIS software against 2019 color orthoimagery from the U.S. Geological Survey. Coordinate system: NAD 1983 State Plane Massachusetts Mainland (EPSG 26986)."
+    ],
+    "dct_language_sm": [
+        "eng"
+    ],
+    "dct_creator_sm": [
+        "Massachusetts Cooperative Wildlife Research Unit"
+    ],
+    "dct_publisher_sm": [
+        "U.S. Department of Agriculture"
+    ],
+    "schema_provider_s": "UMass",
+    "gbl_resourceClass_sm": [
+        "Imagery"
+    ],
+    "gbl_resourceType_sm": [
+        "Aerial photographs"
+    ],
+    "dct_subject_sm": [
+        "Historical aerial imagery",
+        "Black-and-white photos",
+        "Landscape"
+    ],
+    "dcat_theme_sm": [
+        "Imagery",
+        "Land Cover"
+    ],
+    "dcat_keyword_sm": [
+        "maconnell",
+        "maconell",
+        "macconnel",
+        "macconel"
+    ],
+    "dct_temporal_sm": [
+        "1951"
+    ],
+    "dct_issued_s": "1951-10-18",
+    "gbl_indexYear_im": [
+        1951
+    ],
+    "dct_spatial_sm": [
+        "County subdivisions not defined, MA",
+        "Nantucket County, MA",
+        "Massachusetts"
+    ],
+    "locn_geometry": "POLYGON ((-69.99493816599994 41.344225581000046, -69.99606530499995 41.30278678500008, -69.94031910599995 41.301911344000075, -69.93915604499995 41.34334957300007, -69.99493816599994 41.344225581000046))",
+    "dcat_bbox": "ENVELOPE(-69.99606531,-69.93915605,41.34422558,41.30191134)",
+    "pcdm_memberOf_sm": [
+        "umass-macconnell-1951"
+    ],
+    "dct_rights_sm": [
+        "Requests to publish, redistribute, or replicate this material should be addressed to Special Collections and University Archives, University of Massachusetts Amherst Libraries. For more information, see <a href=\"http://scua.library.umass.edu/services-at-scua/permissions/\">http://scua.library.umass.edu/services-at-scua/permissions/</a>."
+    ],
+    "dct_rightsHolder_sm": [
+        "Special Collections and University Archives, University of Massachusetts Amherst Libraries"
+    ],
+    "dct_accessRights_s": "Public",
+    "dct_format_s": "GeoTIFF",
+    "gbl_fileSize_s": "90.9 MB",
+    "dct_references_s": "{\"http://schema.org/url\":\"https://credo.library.umass.edu/view/full/mufs190-1951-dpr1k31-i001\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://credo.library.umass.edu/media/mufs190-1951-dpr1k31-i001.reference.tif\",\"label\":\"GeoTIFF\"},{\"url\":\"https://credo.library.umass.edu/images/resize/full/mufs190-1951-dpr1k31-i001_00001.jpg\",\"label\":\"High-Res JPG\"}],\"http://iiif.io/api/image\":\"https://credo.library.umass.edu/iiif/mufs190-1951-dpr1k31-i001_00001.tif/info.json\"}",
+    "id": "umass-mufs190-1951-dpr1k31-i001",
+    "dct_identifier_sm": [
+        "mufs190-1951-dpr1k31-i001"
+    ],
+    "gbl_mdModified_dt": "2026-12-09T10:43:56Z",
+    "gbl_mdVersion_s": "Aardvark",
+    "gbl_suppressed_b": false,
+    "gbl_georeferenced_b": true,
+    "umass_annotated_s": "Not annotated",
+    "umass_geonameID_s": ""
+}

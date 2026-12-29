@@ -1,0 +1,63 @@
+{
+  "id": "umass-sw-data-10691",
+  "dct_title_s": "Stream Temperature (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Stream temperature settings variable"
+  ],
+  "dct_description_sm": [
+    "Ecological settings variable for the Designing Sustainable Landscapes project: stream temperature in the Northeast U.S., 30-m resolution raster data. Several fish species (e.g., brook trout) can only survive in coldwater streams, which have higher levels of dissolved O2, while other fish species are adapted to warmer streams. At the same time, ectotherms such as aquatic insects and fish can develop more quickly in warmer streams. Stream temperature is a coarse classification of streams by mean annual temperature."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "73.03 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5W0944G"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10691\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/d31cb3f9-3467-48d7-99a7-ed85ffb5a79f/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/c6c4fa0f-9542-48d0-b539-03fc625dbbf5/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

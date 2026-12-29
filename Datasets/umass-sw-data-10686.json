@@ -1,0 +1,63 @@
+{
+  "id": "umass-sw-data-10686",
+  "dct_title_s": "Soil Depth, Chemistry, and Water-Holding Capacity (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Soil available water supply, Soil depth to restrictive layer, and Soil pH settings variables"
+  ],
+  "dct_description_sm": [
+    "Ecological settings variables for the Designing Sustainable Landscapes project: soil variables in the Northeast U.S., 30-m resolution raster data. Soils are important drivers of natural communities. We picked three soil attributes that represent the most important factors: depth, chemistry, and water-holding capacity. Depth to resistant layer measures the depth of soils to a restrictive layer (e.g., bedrock) that limits root depth. Areas with shallow soils (usually on steep slopes or ridgetops) can\u2019t support deep-rooted plants. Soil pH strongly affects nutrient uptake by plants. In the east, soils with higher pH (e.g., in areas with limestone bedrock) tend to support a greater diversity of plants, including a number of species that typically grow only in sweet soils. Conversely, some groups of plants (such as members of Ericaceae) are specialized to acidic soils, where generalist species grow poorly at best. Available water supply (AWS) measures the water-holding capacity of soils. It is measured as the total volume of water that available to plants when the soil, inclusive of rock fragments, is at field capacity. Soils with a high AWS are more drought-resistant, supporting plant growth through periods without rain\u2014for instance, good agricultural soils have a high AWS. AWS is calculated as the available water capacity times the thickness of each soil horizon to a specified depth (25 cm in this case). Note that AWS is distinct from our topographic wetness settings variable, which estimates the amount of water delivered to the soil at each point."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Geology"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "269.49 MB",
+  "dct_identifier_sm": [
+    "10.7275/R50P0X86"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10686\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/457c455f-0e4a-45fb-83ae-458d7f61f598/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/6a3ff275-3021-4ca5-bb39-0f415c9b6454/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

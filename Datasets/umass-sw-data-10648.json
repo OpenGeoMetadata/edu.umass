@@ -1,0 +1,87 @@
+{
+  "id": "umass-sw-data-10648",
+  "dct_title_s": "Sediment and Water Level Data for the North-South River Estuary and Tidal Marsh, MA, 2018-2020",
+  "dct_alternative_sm": [
+    "North River and South River Estuary Tidal Marsh and Channel Sediment and Water Level Data"
+  ],
+  "dct_description_sm": [
+    "Observations from 31 point locations in the North-South Rivers estuary and tidal marsh in the Massachusetts (U.S.) towns of Marshfield, Scituate, and Norwell. Point location coordinates are provided in a CSV. Additional data tables include: 1) sediment core data, including x-ray fluorescence data, organic content, and foraminifera counts",
+    "2) tidal channel observations of water level and turbidity",
+    "and 3) marsh platform observations of water level and turbidity."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Baranes, Hannah",
+    "Yellen, Brian",
+    "Woodruff, Jonathan",
+    "Geyer, W Rockwell",
+    "Richardson, Justin",
+    "Griswold, Frances"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "Marsh",
+    "Estuary",
+    "Tides",
+    "Turbidity",
+    "Sediment",
+    "Foraminifera",
+    "Sediment Core",
+    "Loss-on-ignition",
+    "Massachusetts",
+    "Other Earth Sciences",
+    "Sedimentology",
+    "Stratigraphy"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Geology",
+    "Oceans"
+  ],
+  "dct_temporal_sm": [
+    "2018",
+    "2020"
+  ],
+  "dct_issued_s": "2021-10-01",
+  "gbl_indexYear_im": [
+    2018,
+    2020
+  ],
+  "dct_spatial_sm": [
+    "Marshfield, MA",
+    "Norwell, MA",
+    "Norwell, MA",
+    "Plymouth County, MA",
+    "Massachusetts"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_license_sm": [
+    "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Tabular Data",
+  "gbl_fileSize_s": "18.72 MB",
+  "dct_identifier_sm": [
+    "10.7275/szte-xm56"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-70.790809, -70.676839, 42.1738375, 42.0938237)",
+  "dcat_bbox": "ENVELOPE(-70.790809, -70.676839, 42.1738375, 42.0938237)",
+  "dcat_centroid": "42.133831,-70.733824",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10648\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/73711e1c-ab39-4d91-a50c-b068c76838ed/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/912be30b-42a8-4ffc-a500-79012a7fd8ca/download\",\"label\":\"CSVs\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

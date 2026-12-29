@@ -1,0 +1,65 @@
+{
+  "id": "umass-sw-data-10701",
+  "dct_title_s": "Tidal Restrictions (30m), Northeast U.S., 2010",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Tidal Restrictions metric"
+  ],
+  "dct_description_sm": [
+    "Metrics for the Designing Sustainable Landscapes project: tidal restrictions metric and tidal restriction points in the Northeast U.S., 30-m resolution raster. Tidal restrictions include undersized culverts and bridges, tide gates, dikes, and other structures that interfere with normal tidal flushing in estuarine systems. As a stressor metric, tidal restrictions uses an estimate of the historic loss of mapped salt marshes in areas where they should occur given elevation and tidal regime to indicate the location and magnitude of potential tidal restrictions. The metric estimates the effect of potential tidal restrictions on upstream wetland systems, including intertidal systems such as salt marshes, as well as freshwater systems and low-lying nonforested uplands that may have once been intertidal. Metric values range from 0 (no effect from downstream tidal restrictions) to 1 (severe effect)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data",
+    "Point data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters",
+    "Oceans"
+  ],
+  "dct_temporal_sm": [
+    "2010"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2010
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "7.69 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5Q81B9C"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10701\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/ddcd21ed-9944-4288-af1f-29b0177c149b/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/58b12916-c85a-4323-90f7-68b1119ac3ef/content\",\"label\":\"GeoTIFF and Shapefile\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

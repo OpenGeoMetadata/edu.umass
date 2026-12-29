@@ -1,0 +1,60 @@
+{
+  "id": "umass-sw-data-58970",
+  "dct_title_s": "Geomorphically-Classified Salt Marsh Units, Northeast U.S., 2026",
+  "dct_alternative_sm": [
+    "GEOMORPHICALLY-CLASSIFIED SALT MARSH UNITS TO PREDICT MARSH SEDIMENT THICKNESS, NORTHEAST UNITED STATES"
+  ],
+  "dct_description_sm": [
+    "Data for the thesis 'Using Geomorphic Classification and Remote Observations to Predict Salt Marsh Sediment Thickness in the Northeast US' (https://hdl.handle.net/20.500.14394/58073). Polygon shapefile of all salt marsh units in the Northeast U.S. classified into thin- (median = 1.0 m) vs. thick-layer (median = 2.1 m) geomorphologies, as defined by Reves-Sohn (2026) to predict marsh sediment thickness."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Reves-Sohn, Sintra",
+    "Yellen, Brian"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Polygon data"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters",
+    "Oceans"
+  ],
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "dct_issued_s": "2026-02",
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_license_sm": [
+    "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Shapefile",
+  "gbl_fileSize_s": "99.43 MB",
+  "dct_identifier_sm": [
+    "10.7275/3hvw-hy54"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-74.246056, -66.984779, 45.096044, 40.502088)",
+  "dcat_bbox": "ENVELOPE(-74.246056, -66.984779, 45.096044, 40.502088)",
+  "dcat_centroid": "42.799066,-70.615418",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/58970\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/5911a9d3-fb26-476b-86d2-45a11b9682de/download\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/bitstreams/80fe63c6-adf5-4414-8ed0-2e8dc60904ef/download\",\"label\":\"Shapefile\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

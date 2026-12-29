@@ -1,0 +1,64 @@
+{
+  "id": "umass-sw-data-10702",
+  "dct_title_s": "Predicted Sea Level Rise (30m), Northeast U.S., 2080",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Sea level rise metric"
+  ],
+  "dct_description_sm": [
+    "Metrics for the Designing Sustainable Landscapes project: sea level rise metric in the Northeast U.S., 30-m resolution raster. The sea level rise metric estimates the probability of the focal cell being unable to adapt to predicted inundation by sea level rise (SLR). Whether a site gets inundated by salt water permanently due to sea level rise or intermittently via storm surges associated with sea level rise determines whether an ecosystem can persist at a site and thus its ability to support a characteristic plant and animal community. Based on a sea level rise inundation model developed by USGS Woods Hole (Lentz et al. 2015). As a stressor metric, sea level rise ranges from 0 (no effect from sea level rise) to 1 (severe effect)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dct_subject_sm": [
+    "Environmental Sciences",
+    "Sustainability"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Climate",
+    "Oceans"
+  ],
+  "dct_temporal_sm": [
+    "2080"
+  ],
+  "dct_issued_s": "2017",
+  "gbl_indexYear_im": [
+    2080
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "GeoTIFF",
+  "gbl_fileSize_s": "173.25 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5KH0KJ6"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10702\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/fc0fd8ce-ebf3-4a3c-a68d-66aae1b803a4/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/bceaea42-283a-4838-b4fa-20ef596c1d9d/content\",\"label\":\"GeoTIFF\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

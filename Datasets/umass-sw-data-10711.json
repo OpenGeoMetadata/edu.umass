@@ -1,0 +1,60 @@
+{
+  "id": "umass-sw-data-10711",
+  "dct_title_s": "Climate Stress (30m), Northeast U.S., 2080",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: Climate Stress Metric"
+  ],
+  "dct_description_sm": [
+    "Metrics for the Designing Sustainable Landscapes project: climate stress metric in the Northeast U.S., 30-m resolution raster. The climate stress metric assesses the estimated climate stress that may be exerted on a focal cell in 2080 based on departure from the current climate niche breadth of the corresponding ecosystem. Essentially, this metric measures the magnitude of climate change stress at the focal cell based on the current climate niche of the corresponding ecosystem and the predicted change in climate between 2010-2080 based on the average of two climate change scenarios. Cells where the predicted climate suitability in the future decreases (i.e., climate is becoming less suitable for that ecosystem) are considered stressed, and the stress increases as the predicted climate becomes less suitable based on the ecosystem's current climate niche model. Conversely, cells where the predicted climate suitability in the future increases (i.e., climate is improving for that ecosystem) are considered unstressed and assigned a value of zero. As a stressor metric, climate stress values range from 0 (no effect from climate stress) to a theoretical maximum of 1 (severe effect",
+    "although in real landscapes, the metric never reaches 1)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Compton, Brad",
+    "Plunkett, Ethan",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data"
+  ],
+  "dcat_theme_sm": [
+    "Climate",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2080"
+  ],
+  "dct_issued_s": "2018",
+  "gbl_indexYear_im": [
+    2080
+  ],
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "433.57 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5JH3JDT"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10711\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/160a6ec8-71ab-4875-95dc-8f535ec74b16/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/37c813d4-3902-441b-b0ca-07bbc38fbeb8/content\",\"label\":\"GeoTIFF and CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

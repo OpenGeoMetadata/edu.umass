@@ -1,0 +1,54 @@
+{
+  "id": "umass-sw-data-10712",
+  "dct_title_s": "HUC6 Watersheds (30m), Northeast U.S.",
+  "dct_alternative_sm": [
+    "Designing Sustainable Landscapes: HUC6 Watersheds"
+  ],
+  "dct_description_sm": [
+    "Subregions used for building cores in the Designing Sustainable Landscapes project. This layer is based on the USGS Hydrologic Unit Codes (HUC) as extended in the USDA Watershed Boundary Dataset at the 6th level of the hierarchy (thus HUC6). In their original form these represent watersheds, sections of watersheds, and, especially in coastal areas, collections of watersheds of approximately equal size. We clipped the HUC6 boundaries to the Northeast Region and then manually edited the boundaries to make the HUCs and HUC fragments that remained within the Northeast Region more uniform in size and eliminate most disjunct HUC6s."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "McGarigal, Kevin",
+    "Plunkett, Ethan",
+    "Compton, Brad",
+    "DeLuca, William V.",
+    "Grand, Joanna"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Raster data",
+    "Polygon data"
+  ],
+  "dcat_theme_sm": [
+    "Environment",
+    "Inland Waters"
+  ],
+  "dct_issued_s": "2018",
+  "dct_spatial_sm": [
+    "Northeast U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data02"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "14.69 MB",
+  "dct_identifier_sm": [
+    "10.7275/R5DR2SP3"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_bbox": "ENVELOPE(-83.8444, -66.7805, 47.5634, 36.4945)",
+  "dcat_centroid": "42.222000,-75.457000",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10712\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/6dcc23ae-52c4-41ad-b5e3-a62af688ba12/content\",\"label\":\"ReadMe\"},{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/0fb4d591-03be-4a52-b9b1-321d5544a1e2/content\",\"label\":\"GeoTIFF and Shapefile\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

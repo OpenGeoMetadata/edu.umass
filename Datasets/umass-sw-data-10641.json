@@ -1,0 +1,76 @@
+{
+  "id": "umass-sw-data-10641",
+  "dct_title_s": "Soil Erosion Rate Estimates in the Midwestern U.S., 2016-2019",
+  "dct_alternative_sm": [
+    "Historical rates of soil erosion in the Midwestern U.S."
+  ],
+  "dct_description_sm": [
+    "In the Midwestern U.S., erosion has caused native prairie remnants to become perched above surrounding farmland, providing an opportunity to measure historical soil loss. We conducted high-resolution topographic surveys across erosional escarpments at the boundary between 20 prairies and adjacent fields. Data were collected in 2016,2017, and 2019 in South Dakota, Nebraska, Minnesota, Iowa, and Illinois. Data includes coordinates, elevation data, and transect number for 20 topographic survey locations (CSVs and shapefiles) and estimates of soil loss and historically averaged erosion rates (GeoTIFFs)."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "gbl_displayNote_sm": [
+    "Info: This is an open dataset deposited in Globus. To access it, users must sign in through an organization or with a Globus login: https://app.globus.org/file-manager?origin_id=b9120884-93ae-4a90-9f91-1556b01569e7&origin_path=%2FMidwestSoilLoss_Repository%2F"
+  ],
+  "dct_creator_sm": [
+    "Thaler, Evan",
+    "Kwang, Jeffrey S.",
+    "Larsen, Isaac"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Polygon data",
+    "Raster data",
+    "Point data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "soil erosion",
+    "geomorphology",
+    "Midwestern US",
+    "agriculture",
+    "native prairies",
+    "Environmental Monitoring",
+    "Geomorphology",
+    "Natural Resources and Conservation"
+  ],
+  "dcat_theme_sm": [
+    "Geology",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2016-2019"
+  ],
+  "dct_issued_s": "2021",
+  "gbl_indexYear_im": [
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_spatial_sm": [
+    "Midwestern U.S."
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Mixed",
+  "gbl_fileSize_s": "5.05 MB",
+  "dct_identifier_sm": [
+    "10.7275/76w5-1z60"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-99.853214, -84.788478, 49.000008, 41.826154)",
+  "dcat_bbox": "ENVELOPE(-99.853214, -84.788478, 49.000008, 41.826154)",
+  "dcat_centroid": "42.998528,-92.320846",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/10641\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/bitstreams/d1d1e231-3681-460f-b780-c3b1c28e2db3/download\",\"label\":\"ReadMe\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "umass-sw-data-21687",
+  "dct_title_s": "Distribution of Invasive Plant Species in the Contiguous U.S., 2016",
+  "dct_alternative_sm": [
+    "Distribution Locations of Invasive Species (Out of the Weeds? Reduced Plant Invasion Risk with Climate Change in the Continental United States)"
+  ],
+  "dct_description_sm": [
+    "Source data for the manuscript 'Out of the Weeds? Reduced Plant Invasion Risk with Climate Change in the Continental United States' (https://doi.org/10.1016/j.biocon.2016.09.015). Nearly 1.5 million occurrence points of invasive plant species were compiled by searching 33 collections of field and museum data (see Table S1 in Supporting Information). The comma-delimited data file includes the species code (see Table S2 for full species names), latitude, and longitude in decimal degrees (WGS84) for the occurence points used in model fitting. Some data use agreements prohibit the publication of coordinate data and those points have been removed."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_creator_sm": [
+    "Bradley, Bethany",
+    "Allen, Jenica"
+  ],
+  "dct_publisher_sm": [
+    "University of Massachusetts Amherst"
+  ],
+  "schema_provider_s": "UMass",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "gbl_resourceType_sm": [
+    "Point data",
+    "Table data"
+  ],
+  "dct_subject_sm": [
+    "invasive species",
+    "climate change",
+    "plant invasion",
+    "Ecology and Evolutionary Biology",
+    "Natural Resources and Conservation"
+  ],
+  "dcat_theme_sm": [
+    "Biology",
+    "Environment"
+  ],
+  "dct_temporal_sm": [
+    "2016"
+  ],
+  "dct_issued_s": "2016",
+  "gbl_indexYear_im": [
+    2016
+  ],
+  "dct_spatial_sm": [
+    "United States"
+  ],
+  "pcdm_memberOf_sm": [
+    "umass-sw-data01"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_format_s": "Tabular Data",
+  "gbl_fileSize_s": "37.80 MB",
+  "dct_identifier_sm": [
+    "10.7275/8166"
+  ],
+  "gbl_mdVersion_s": "Aardvark",
+  "locn_geometry": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_bbox": "ENVELOPE(-124.68721, -66.964659, 49.3892854, 25.0799164)",
+  "dcat_centroid": "37.234600,-95.825935",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://hdl.handle.net/20.500.14394/21687\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://scholarworks.umass.edu/server/api/core/bitstreams/4b856a18-61a2-4519-bccf-bf25af0735b4/content\",\"label\":\"CSV\"}]}",
+  "gbl_mdModified_dt": "2026-09-23T21:39:25Z"
+}
